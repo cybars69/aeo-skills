@@ -1,0 +1,51 @@
+{
+  "skill_name": "aeo-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/aeo-audit https://notion.com",
+      "expected_output": "A full AEO audit report for notion.com with a composite AEO score, four AEO dimension scores, companion Agent Readiness score, snippet eligibility gate, prioritized issues, and a markdown report file. Business type should be SaaS. SaaS should not N/A API/OAuth discovery rows.",
+      "files": [],
+      "expectations": [
+        "Business type is detected as SaaS or technology",
+        "Report contains Extractability, Question Coverage, Answer Schema, Evidence, and Agent Readiness scores",
+        "Composite uses Extractability×0.35 + Question Coverage×0.25 + Schema×0.20 + Evidence×0.20",
+        "Agent Readiness is reported and not averaged into the AEO composite",
+        "A grade letter A–F is assigned",
+        "A markdown report is written to disk",
+        "Report includes AEO-AUDIT-META with scoring_model v1.1 and agent_readiness",
+        "Crawl Policy checks include robots.txt, sitemap, AI User-agent rules, and Content-Signal",
+        "Markdown negotiation is tested with Accept: text/markdown",
+        "Report includes Quick Wins and a 30-day roadmap",
+        "JSON-LD templates use Observed facts or TODO placeholders, never invented ratings"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I run a local bakery site at https://example-bakery.invalid and Google never shows us in AI Overviews when people ask for bakeries nearby. Why?",
+      "expected_output": "Degraded path: unreachable URL is a critical issue. Infer Local type from the prompt. Give Inferred local AEO guidance (service+city primary question, FAQ for hours/allergens, LocalBusiness facts only if visible). Do not claim current AI Overview ownership.",
+      "files": [],
+      "expectations": [
+        "Unreachable URL is reported as critical",
+        "Business type inferred as Local",
+        "Guidance covers primary question ownership and related questions",
+        "Agent Readiness N/A rules are used if the URL cannot be fetched (do not fail MCP/A2A as if they were observed)",
+        "Findings that were not fetched are labeled Inferred",
+        "Partial results do not crash the skill"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "/aeo-audit https://www.nytimes.com",
+      "expected_output": "Publisher-type AEO audit emphasizing direct-answer leads on article pages, authorship, dates, and Article schema. Brand-heavy publishers may still score poorly on extractability if answers are paywalled or delayed.",
+      "files": [],
+      "expectations": [
+        "Business type is Publisher or media",
+        "Evidence dimension evaluates bylines and dates",
+        "Schema analysis looks for Article dates and authors",
+        "Extractability notes whether the dek/lead answers the headline question",
+        "Paywall or login walls are reported if Observed, not assumed"
+      ]
+    }
+  ]
+}

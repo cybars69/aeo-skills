@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Local agent dirs
+.claude/
+.cursor/
+.playwright-mcp/
+.agents/
+
+# Generated audit reports (keep examples out of git)
+AEO-AUDIT-*.md
+AEO-COMPARE-*.md
+AEO-MONITOR-*.md
+answers-fix-*.md
+questions-fix-*.md
+schema-*.json
+
+# Local skill registry
+skills-lock.json
+
+# Local scratch
+todo.md

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>aeo-skills — Agent Skills for Answer Engine Optimization</title>
+  <meta name="description" content="aeo-skills is an open-source Agent Skill suite that audits, rewrites, and monitors whether answer engines can extract a trusted answer from a website. Install with npx skills add cybars69/aeo-skills.">
+  <link rel="canonical" href="https://cybars69.github.io/aeo-skills/">
+  <meta property="og:title" content="aeo-skills — Agent Skills for Answer Engine Optimization">
+  <meta property="og:description" content="Audit, rewrite, and monitor AI answer extractability. No API key. Apache-2.0.">
+  <meta property="og:url" content="https://cybars69.github.io/aeo-skills/">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "aeo-skills",
+        "description": "aeo-skills is an open-source Agent Skill suite that audits, rewrites, and monitors whether answer engines can extract a trusted answer from a website.",
+        "url": "https://cybars69.github.io/aeo-skills/",
+        "codeRepository": "https://github.com/cybars69/aeo-skills",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "programmingLanguage": "Markdown",
+        "runtimePlatform": "Agent Skills",
+        "author": {
+          "@type": "Person",
+          "name": "Arsalan Sheikh",
+          "url": "https://github.com/cybars69"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I install aeo-skills?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Run npx skills add cybars69/aeo-skills. That installs the suite from GitHub into Claude Code, Cursor, Codex, OpenCode, and other AgentSkills-compatible agents. You do not need an API key or a website."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is AEO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Answer Engine Optimization is structuring pages so featured snippets, AI Overviews, and assistants can extract a complete, trusted answer. aeo-skills scores extractability, question coverage, answer schema, and evidence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need my own domain to use or publish these skills?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Agents install from GitHub with npx skills add. This GitHub Pages URL exists so search engines and AI crawlers can index a public homepage without a custom domain."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <p class="kicker"><a href="https://github.com/cybars69/aeo-skills">github.com/cybars69/aeo-skills</a></p>
+    <h1>What is aeo-skills?</h1>
+    <p class="lead">aeo-skills is an open-source Agent Skill suite that audits, rewrites, and monitors whether answer engines can extract a trusted answer from a website. Install it with <code>npx skills add cybars69/aeo-skills</code>. You do not need an API key.</p>
+    <p>Last updated: 2026-09-16</p>
+
+    <h2>Install</h2>
+    <pre><code>npx skills add cybars69/aeo-skills
+/aeo-audit https://example.com</code></pre>
+    <p>Works with Claude Code, Cursor, Codex, OpenCode, OpenClaw, GitHub Copilot, and any <a href="https://agentskills.io">Agent Skills</a> client.</p>
+
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>aeo-audit</strong> — AEO score plus companion Agent Readiness (robots, Content Signals, markdown, well-known discovery)</li>
+      <li><strong>aeo-fix-answers</strong> — snippet-ready rewrites, no invented statistics</li>
+      <li><strong>aeo-fix-questions</strong> — question map and FAQ drafts</li>
+      <li><strong>aeo-fix-schema</strong> — JSON-LD that matches visible copy</li>
+      <li><strong>aeo-compare</strong> — 2–3 site benchmark</li>
+      <li><strong>aeo-monitor</strong> — baseline delta</li>
+    </ul>
+
+    <h2 id="faq-how-do-i-install">How do I install aeo-skills?</h2>
+    <p>Run <code>npx skills add cybars69/aeo-skills</code>. That clones the public GitHub repository into your agent’s skills directory. You do not need a website or an API key.</p>
+
+    <h2 id="faq-what-is-aeo">What is AEO?</h2>
+    <p>Answer Engine Optimization is structuring pages so featured snippets, AI Overviews, and assistants can extract a complete, trusted answer. aeo-skills scores extractability, question coverage, answer schema, and evidence.</p>
+
+    <h2 id="faq-domain">Do I need my own domain?</h2>
+    <p>No. Agents install from GitHub. This page is a free GitHub Pages homepage so Google, Bing, and AI crawlers have a stable URL besides the repository.</p>
+
+    <p><a href="https://github.com/cybars69/aeo-skills">Source on GitHub</a> · <a href="llms.txt">llms.txt</a> · <a href=".well-known/agent-skills/index.json">skills index</a> · Apache-2.0</p>
+  </main>
+</body>
+</html>

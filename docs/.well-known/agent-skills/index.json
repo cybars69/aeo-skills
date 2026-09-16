@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "aeo-audit",
+      "type": "skill-md",
+      "description": "AEO audit with extractability, question coverage, answer schema, evidence, and companion Agent Readiness.",
+      "url": "https://raw.githubusercontent.com/cybars69/aeo-skills/main/skills/aeo-audit/SKILL.md",
+      "digest": "sha256:934371da9f5f3e3e48df092cfd99910606d1759af3f4ed525a0dc82b2b3a494d"
+    },
+    {
+      "name": "aeo-fix-answers",
+      "type": "skill-md",
+      "description": "Rewrite passages into snippet-ready answers without inventing statistics.",
+      "url": "https://raw.githubusercontent.com/cybars69/aeo-skills/main/skills/aeo-fix-answers/SKILL.md",
+      "digest": "sha256:753608c7ab2afa46c73adba6abf1ba9a3b8df6044a3ce6e0815178220c8e4edb"
+    },
+    {
+      "name": "aeo-fix-questions",
+      "type": "skill-md",
+      "description": "Map real questions to URLs and draft FAQ answers without stuffing.",
+      "url": "https://raw.githubusercontent.com/cybars69/aeo-skills/main/skills/aeo-fix-questions/SKILL.md",
+      "digest": "sha256:f14e62718f67d5ec8a891ae47ae74aa5b5892e1f455b57c60948c8b68f670e72"
+    },
+    {
+      "name": "aeo-fix-schema",
+      "type": "skill-md",
+      "description": "Generate FAQPage, HowTo, and mainEntity JSON-LD that matches visible content.",
+      "url": "https://raw.githubusercontent.com/cybars69/aeo-skills/main/skills/aeo-fix-schema/SKILL.md",
+      "digest": "sha256:7d9b7255591eed4d710ee41756e644c73b393c77bd63c17cfba01c49d7656d5e"
+    },
+    {
+      "name": "aeo-compare",
+      "type": "skill-md",
+      "description": "Compare AEO and Agent Readiness scores across 2-3 websites.",
+      "url": "https://raw.githubusercontent.com/cybars69/aeo-skills/main/skills/aeo-compare/SKILL.md",
+      "digest": "sha256:a6541203cce581f44c202b9c3aef72e0cf51c6f65f4e6e6e8852624e83a75ce2"
+    },
+    {
+      "name": "aeo-monitor",
+      "type": "skill-md",
+      "description": "Re-audit a site against a previous AEO baseline and track regressions.",
+      "url": "https://raw.githubusercontent.com/cybars69/aeo-skills/main/skills/aeo-monitor/SKILL.md",
+      "digest": "sha256:5034070c78e37568cce04deeca8c79cbf752354fe691cf5f102e3b9f5f0bc10e"
+    }
+  ]
+}

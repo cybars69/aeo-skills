@@ -1,0 +1,29 @@
+{
+  "name": "aeo-skills",
+  "version": "1.1.0",
+  "description": "Open-source Agent Skills for Answer Engine Optimization (AEO). Diagnose, fix, and monitor whether answer engines can extract, trust, and serve your pages as the answer. Compatible with Claude Code, OpenCode, OpenClaw, Codex CLI, Cursor, and other AgentSkills clients.",
+  "keywords": [
+    "aeo",
+    "answer-engine-optimization",
+    "ai-overviews",
+    "featured-snippets",
+    "faq",
+    "schema-markup",
+    "json-ld",
+    "ai-search",
+    "agent-skill",
+    "agentskills",
+    "claude-code-skill",
+    "chatgpt",
+    "perplexity",
+    "gemini",
+    "seo"
+  ],
+  "homepage": "https://cybars69.github.io/aeo-skills/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cybars69/aeo-skills"
+  },
+  "license": "Apache-2.0",
+  "author": "Arsalan Sheikh"
+}

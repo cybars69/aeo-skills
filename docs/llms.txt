@@ -1,0 +1,30 @@
+# aeo-skills
+
+> Open-source Agent Skills that audit, rewrite, and monitor whether answer engines can extract a trusted answer from a website. Companion Agent Readiness checks cover robots.txt, Content Signals, markdown for agents, and well-known discovery.
+
+Install (no website required):
+
+```
+npx skills add cybars69/aeo-skills
+```
+
+## Docs
+
+- [README](https://github.com/cybars69/aeo-skills): install, scoring model, FAQ
+- [AEO scoring guide](https://github.com/cybars69/aeo-skills/blob/main/skills/aeo-audit/references/scoring-guide.md)
+- [Agent Readiness checks](https://github.com/cybars69/aeo-skills/blob/main/skills/aeo-audit/references/agent-readiness.md)
+- [Public homepage](https://cybars69.github.io/aeo-skills/)
+
+## Skills
+
+- [aeo-audit](https://github.com/cybars69/aeo-skills/blob/main/skills/aeo-audit/SKILL.md): composite AEO score + Agent Readiness
+- [aeo-fix-answers](https://github.com/cybars69/aeo-skills/blob/main/skills/aeo-fix-answers/SKILL.md): snippet-ready rewrites
+- [aeo-fix-questions](https://github.com/cybars69/aeo-skills/blob/main/skills/aeo-fix-questions/SKILL.md): question map and FAQ drafts
+- [aeo-fix-schema](https://github.com/cybars69/aeo-skills/blob/main/skills/aeo-fix-schema/SKILL.md): answer JSON-LD
+- [aeo-compare](https://github.com/cybars69/aeo-skills/blob/main/skills/aeo-compare/SKILL.md): 2–3 site benchmark
+- [aeo-monitor](https://github.com/cybars69/aeo-skills/blob/main/skills/aeo-monitor/SKILL.md): baseline delta
+
+## Optional
+
+- [License](https://github.com/cybars69/aeo-skills/blob/main/LICENSE): Apache-2.0
+- [Skills index](https://cybars69.github.io/aeo-skills/.well-known/agent-skills/index.json)
